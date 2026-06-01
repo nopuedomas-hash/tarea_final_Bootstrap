@@ -1,0 +1,30 @@
+.oculto{
+    display: none;
+    margin-top: 20px;
+}
+.imagenes img{
+    height: 50px;
+    width: 12%;
+}
+.imagenes{
+    text-align: center;
+}
+.card{
+    text-align: center;
+}
+.card:hover{
+    border-color: red;
+    scale: 1.01;
+    transition  : 0.5s;
+}
+.nav a:hover{
+
+    font-weight: bold;
+    transition: 0.2s;
+}
+.navbar{
+   position: sticky;
+   top:0px;
+   z-index: 9999999;
+}
+
